@@ -23,6 +23,89 @@
   },
   "catalog": [
     {
+      "id": "hse-oushun-jogakuin-no-danyuu",
+      "type": "series",
+      "name": "Oushun Jogakuin no Danyuu",
+      "poster": "https://hentaisea.com/wp-content/uploads/2026/11/Oushun-Jogakuin-no-Danyuu-Cover-scaled.jpg",
+      "background": "https://hentaisea.com/wp-content/uploads/2026/11/Oushun-Jogakuin-no-Danyuu-Cover-scaled.jpg",
+      "description": "Sakura Haru Girls Academy, a school where girls from noble families gather to learn. The protagonist was hired there as a janitor. But that was just his public face. His true role was that of an “actor.” All the students are celebrities. Scandals are strictly forbidden. ──Therefore, the female students sexual desires are greater and more twisted. To portray their “ideal man.” That was the duty assigned to the protagonist. The first student was “Saeki Ichijou.” She is a student council president, excelling in both academics and sports, from a prestigious family that has even produced prime ministers, a person destined to stand above others. However, she harbored a sexual fetish she couldn’t tell anyone about. The protagonist takes on a role to satisfy her. As her ideal man… her “Master.”",
+      "genres": [
+        "Big Ass",
+        "Female Students",
+        "Oppai",
+        "Stockings",
+        "Uinna Love"
+      ],
+      "studio": "Uinna Love",
+      "year": 2026,
+      "releaseInfo": "2026",
+      "lastUpdated": "2026-09-25T00:00:00.000Z",
+      "episodes": [
+        {
+          "id": "hse-oushun-jogakuin-no-danyuu-episode-1",
+          "slug": "oushun-jogakuin-no-danyuu-episode-1",
+          "number": 1,
+          "title": "Oushun Jogakuin no Danyuu - Episode 1",
+          "poster": "https://hentaisea.com/wp-content/uploads/2026/11/Oushun-Jogakuin-no-Danyuu-Episode-1.jpg",
+          "released": "2026-09-25T00:00:00.000Z"
+        },
+        {
+          "id": "hse-oushun-jogakuin-no-danyuu-episode-2",
+          "slug": "oushun-jogakuin-no-danyuu-episode-2",
+          "number": 2,
+          "title": "Oushun Jogakuin no Danyuu - Episode 2",
+          "poster": "https://hentaisea.com/wp-content/uploads/2026/11/Oushun-Jogakuin-no-Danyuu-Episode-2.jpg",
+          "released": "2026-09-25T00:00:00.000Z"
+        }
+      ],
+      "providers": [
+        "hse"
+      ],
+      "providerSlugs": {
+        "hse": "oushun-jogakuin-no-danyuu"
+      },
+      "ratingBreakdown": {},
+      "metadataScore": 13,
+      "addedAt": "2026-11-29T15:03:13.423Z"
+    },
+    {
+      "id": "hse-hitori-tsuma",
+      "type": "series",
+      "name": "Hitori Tsuma",
+      "poster": "https://hentaisea.com/wp-content/uploads/2026/11/Hitori-Tsuma-Cover.jpg",
+      "background": "https://hentaisea.com/wp-content/uploads/2026/11/Hitori-Tsuma-Cover.jpg",
+      "description": "There he goes again… Yukina came to visit her husband, who was injured at work, but she was exasperated by his behavior of hitting on every woman in sight. Ignoring him, she sat on a bench in the hallway. A coffee was offered to her there. It was Yuto, a young man visiting his recently acquainted girlfriend. He was diligently devoted to her, with a friendly and refreshing demeanor. For Yukina, who couldn’t help but compare him to her husband, it was supposed to be a mere distraction, perfect for observation, but… Seeing a flyer for independence and part-time job recruitment, she rushed into a coffee shop. Facing her across the counter was Yuto, the man from the hospital. She immediately got the job there; it was a newly opened shop, just her and Yuto, the master… The married woman, who had dedicated herself to her husband, found a new encounter… one tainted with immorality and obscenity, It was the arrival of a maddening everyday life…",
+      "genres": [
+        "Big Ass",
+        "Mature",
+        "Oppai",
+        "nur"
+      ],
+      "studio": "nur",
+      "year": 2026,
+      "releaseInfo": "2026",
+      "lastUpdated": "2026-10-30T00:00:00.000Z",
+      "episodes": [
+        {
+          "id": "hse-hitori-tsuma-episode-1",
+          "slug": "hitori-tsuma-episode-1",
+          "number": 1,
+          "title": "Hitori Tsuma - Episode 1",
+          "poster": "https://hentaisea.com/wp-content/uploads/2026/11/Hitori-Tsuma-Episode-1.jpg",
+          "released": "2026-10-30T00:00:00.000Z"
+        }
+      ],
+      "providers": [
+        "hse"
+      ],
+      "providerSlugs": {
+        "hse": "hitori-tsuma"
+      },
+      "ratingBreakdown": {},
+      "metadataScore": 12,
+      "addedAt": "2026-11-29T15:03:13.423Z"
+    },
+    {
       "id": "hse-muramata-san-no-aijou",
       "type": "series",
       "name": "Muramata-san no Aijou",
@@ -325245,6 +325328,6 @@
     "duplicatesMerged": 2369,
     "withRating": 4248
   },
-  "lastUpdated": "2026-11-19T15:16:02.263Z",
+  "lastUpdated": "2026-11-29T15:03:18.449Z",
   "incrementalUpdate": true
 }
