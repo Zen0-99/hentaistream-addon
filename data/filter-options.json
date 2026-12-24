@@ -4245,17 +4245,17 @@
       "None",
       "This Week (0)",
       "This Month (0)",
-      "3 Months (3)",
-      "This Year (48)"
+      "3 Months (1)",
+      "This Year (47)"
     ],
     "raw": {
       "None": null,
       "This Week": 0,
       "This Month": 0,
-      "3 Months": 3,
-      "This Year": 48
+      "3 Months": 1,
+      "This Year": 47
     }
   },
-  "generatedAt": "2026-12-23T13:06:13.270Z",
+  "generatedAt": "2026-12-24T13:14:19.697Z",
   "catalogSize": 4299
 }
